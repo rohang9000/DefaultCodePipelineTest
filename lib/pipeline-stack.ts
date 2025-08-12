@@ -23,7 +23,7 @@ export class PipelineStack extends cdk.Stack {
     const pipeline = new CodePipeline(this, 'Pipeline', {
       pipelineName: 'DefaultPipeline',
       synth: new ShellStep('Synth', {
-        input: CodePipelineSource.gitHub('OWNER/REPO', 'main'),
+        input: CodePipelineSource.gitHub('rohang9000/DefaultCodePipelineTest', 'master'),
         commands: [
           'npm ci',
           'npm run build',
